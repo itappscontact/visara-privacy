@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <title>Gizlilik Politikası — Visara</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="index,follow" />
+  <meta name="description" content="Visara bilgilerinizi nasıl toplar, kullanır ve korur. GDPR / KVKK / CCPA uyumlu." />
+  <link rel="canonical" href="https://itappscontact.github.io/visara-privacy/tr/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" />
+  <style>
+    :root {
+      --bg-primary:   #0B0B10;
+      --bg-secondary: #15151C;
+      --text-primary: #F4F1EA;
+      --text-secondary: #B8B3A8;
+      --text-tertiary: #6B6760;
+      --accent: #C9A87C;
+      --accent-soft: #FFB6A3;
+      --border: rgba(255,255,255,0.08);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   Roboto, "Helvetica Neue", sans-serif;
+      font-size: 17px;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 22px 96px;
+    }
+    header {
+      padding: 16px 0 32px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    header .brand {
+      font-family: "Fraunces", serif;
+      font-weight: 500;
+      font-size: 26px;
+      letter-spacing: -0.01em;
+      color: inherit;
+      text-decoration: none;
+    }
+    .lang-picker {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+      font-size: 14px;
+    }
+    .lang-picker a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+    .lang-picker a:hover {
+      color: var(--text-primary);
+      background: var(--bg-secondary);
+    }
+    .lang-picker a.current {
+      color: var(--text-primary);
+      background: var(--bg-secondary);
+    }
+    h1 {
+      font-family: "Fraunces", serif;
+      font-weight: 500;
+      font-size: 38px;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin: 0 0 16px;
+    }
+    h2 {
+      font-family: "Fraunces", serif;
+      font-weight: 500;
+      font-size: 24px;
+      letter-spacing: -0.015em;
+      margin: 44px 0 14px;
+    }
+    h3 {
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      font-size: 17px;
+      margin: 28px 0 10px;
+      color: var(--text-primary);
+    }
+    p, ul, ol { color: var(--text-primary); }
+    p + p, p + ul, p + ol, ul + p, ol + p { margin-top: 12px; }
+    ul, ol { padding-left: 22px; }
+    li { margin: 5px 0; }
+    strong { color: var(--text-primary); font-weight: 600; }
+    em { color: var(--text-primary); font-style: italic; }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    a:hover { color: var(--accent-soft); }
+    hr {
+      border: 0;
+      height: 1px;
+      background: var(--border);
+      margin: 36px 0;
+    }
+    code {
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: "Geist Mono", ui-monospace, Menlo, Consolas, monospace;
+      font-size: 15px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+      font-size: 14.5px;
+      display: block;
+      overflow-x: auto;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      color: var(--text-secondary);
+      font-weight: 500;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    blockquote {
+      border-left: 2px solid var(--accent);
+      margin: 14px 0;
+      padding: 4px 0 4px 14px;
+      color: var(--text-secondary);
+    }
+    .meta {
+      color: var(--text-tertiary);
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+    footer {
+      margin-top: 64px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      color: var(--text-tertiary);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    footer a { color: var(--text-secondary); }
+    @media (max-width: 480px) {
+      main { padding: 28px 18px 80px; }
+      h1 { font-size: 32px; }
+      h2 { font-size: 21px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../" class="brand">Visara</a>
+      <nav class="lang-picker"><a href="../en/">English</a>
+      <a href="../tr/" class="current">Türkçe</a>
+      <a href="../de/">Deutsch</a>
+      <a href="../es/">Español</a>
+      <a href="../fr/">Français</a>
+      <a href="../pt-br/">Português (Brasil)</a></nav>
+    </header>
+
+    <h1 id="visara-gizlilik-politikas">Visara — Gizlilik Politikası</h1>
+<p class="meta"><strong>Yürürlük tarihi:</strong> 29 Nisan 2026
+<strong>Son güncelleme:</strong> 29 Nisan 2026
+<strong>Veri sorumlusu:</strong> IT Apps (Visara mobil uygulamasının işletmecisi)
+<strong>İletişim:</strong> itapps.contac@gmail.com</p>
+<p>Bu Gizlilik Politikası, Visara mobil uygulamasını ("<strong>Uygulama</strong>") kullandığınızda Visara'nın ("<strong>Visara</strong>", "<strong>biz</strong>") hangi kişisel verileri topladığını, nasıl kullandığını, kimlerle paylaştığını ve sahip olduğunuz hakları açıklar. Visara, varsayılan olarak veri toplamayı en aza indirecek ve biyometrik bilgileri mümkün olduğunca cihazda işleyecek şekilde tasarlanmıştır.</p>
+<p>Bu Politikayı kabul etmiyorsanız lütfen Uygulamayı kullanmayın.</p>
+<hr>
+<h2 id="1-biz-kimiz">1. Biz kimiz</h2>
+<p>Visara, yapay zekâ destekli bir glow-up koçudur. Bir selfie çekersiniz; Uygulama bir skor, alt metrikler ve kişiselleştirilmiş haftalık bir gelişim planı üretir. Uygulama <strong>IT Apps</strong> tarafından işletilir ve <strong>itapps.contac@gmail.com</strong> adresinden ulaşılabilir.</p>
+<p>Avrupa Ekonomik Alanı (AEA), Birleşik Krallık ve Türkiye'deki kullanıcılar için IT Apps, aşağıda açıklanan kişisel verilerin <strong>veri sorumlusudur</strong>.</p>
+<hr>
+<h2 id="2-topladgmz-bilgiler">2. Topladığımız bilgiler</h2>
+<h3 id="21-dogrudan-bize-verdiginiz-bilgiler">2.1. Doğrudan bize verdiğiniz bilgiler</h3>
+<ul>
+<li><strong>Onboarding cevapları.</strong> Yaş aralığı, cinsiyet (veya "belirtmek istemiyorum") ve onboarding sırasında seçtiğiniz hedefler. Cihazınızda saklanır.</li>
+<li><strong>Selfie / yüz fotoğrafı.</strong> Bir analiz talep ettiğinizde cihazınızın kamerasından çekilir.</li>
+<li><strong>Koç mesajları.</strong> Opsiyonel AI koç özelliğine gönderdiğiniz metin.</li>
+<li><strong>Hesap kimlikleri</strong> (hesap oluşturursanız). Cihazınızda üretilen takma adlı (pseudonymous) bir kurulum kimliği. Yasal adınızı <strong>istemiyoruz</strong>.</li>
+<li><strong>Destek yazışmaları.</strong> <strong>itapps.contac@gmail.com</strong> adresine bize gönderdiğiniz her şey (e-posta adresi, mesaj gövdesi, ekler).</li>
+</ul>
+<h3 id="22-selfienizden-turettigimiz-bilgiler">2.2. Selfie'nizden türettiğimiz bilgiler</h3>
+<ul>
+<li><strong>Yüz işaret noktaları (landmark) ve geometrik metrikler.</strong> <strong>Cihazınızda</strong> Google ML Kit Face Detection (Android) veya Apple Vision (iOS) ile tespit edilir — örneğin simetri oranı, çene açısı, kantal eğim, gülümseme olasılığı. Bunlar görsel değil, sayısal değerlerdir.</li>
+<li><strong>Bütünsel skor ve plan.</strong> Tamamen cihazınızda deterministik bir şablon motoruyla ya da — bulut analiz yolu etkinleştirildiğinde — selfie'niz ve türetilen metriklerin güvenli backend proxy'miz üzerinden işleyenimize (Google — Gemini API) iletilmesiyle üretilir. Bulut yolu ilk kullanıldığında uygulama içinde bilgilendirme gösterilir ve reddedebilirsiniz.</li>
+</ul>
+<h3 id="23-otomatik-olarak-toplanan-bilgiler">2.3. Otomatik olarak toplanan bilgiler</h3>
+<ul>
+<li><strong>Cihaz ve tanı verileri.</strong> İşletim sistemi, uygulama sürümü, cihaz modeli, dil tercihi ve çökme kayıtları, paylaşmayı seçmediğiniz sürece <strong>cihazınızda kalır</strong>.</li>
+<li><strong>Abonelik ve satın alma verileri.</strong> Apple/Google ve abonelik işleyicimiz (RevenueCat) tarafından yönetilir. Takma adlı bir kullanıcı kimliği, plan, deneme durumu, yenileme tarihi ve makbuz doğrulama sonucu alırız — <strong>tam kart numaranızı değil</strong>.</li>
+</ul>
+<h3 id="24-toplamadgmz-bilgiler">2.4. <strong>Toplamadığımız</strong> bilgiler</h3>
+<ul>
+<li>Tam GPS konumu, kişiler, mikrofon sesi, SMS, çağrı kayıtları veya sosyal grafiği toplamayız.</li>
+<li>Reklam kimliklerini (IDFA / Android Advertising ID) kullanmayız.</li>
+<li>Size reklam göstermeyiz.</li>
+<li>Kişisel bilgileri satmayız.</li>
+<li>Selfie'lerinizi herhangi bir AI modelini eğitmek için kullanmayız.</li>
+</ul>
+<hr>
+<h2 id="3-bilgilerinizi-nasl-kullanrz">3. Bilgilerinizi nasıl kullanırız</h2>
+<p>Bilgilerinizi yalnızca aşağıdaki amaçlar için ve yalnızca gerekli olduğu süre boyunca kullanırız.</p>
+<table>
+<thead>
+<tr>
+<th>Amaç</th>
+<th>Hukuki dayanak (AEA / BK / Türkiye)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Skorunuzu, alt metriklerinizi ve planınızı oluşturmak</td>
+<td>Sözleşmenin ifası (KVKK m. 5/2-c; GDPR m. 6/1-b)</td>
+</tr>
+<tr>
+<td>Selfie'nizi analiz için <strong>biyometrik veri</strong> olarak işlemek</td>
+<td><strong>Açık rıza</strong> (KVKK m. 6/3; GDPR m. 9/2-a). Rızanızı dilediğiniz zaman geri çekebilirsiniz.</td>
+</tr>
+<tr>
+<td>Uygulamayı işletmek, korumak ve güvenliğini sağlamak</td>
+<td>Meşru menfaat (GDPR m. 6/1-f) — güvenli bir hizmet sunmak</td>
+</tr>
+<tr>
+<td>Kötüye kullanımı, dolandırıcılığı veya politika ihlallerini tespit etmek</td>
+<td>Meşru menfaat / yasal yükümlülük</td>
+</tr>
+<tr>
+<td>Abonelik ödemelerini ve makbuzlarını işlemek</td>
+<td>Sözleşmenin ifası</td>
+</tr>
+<tr>
+<td>İsteğe bağlı ürün bildirimleri göndermek (örn. "haftalık taramanın zamanı")</td>
+<td>Rıza — sistem ayarlarından kapatabilirsiniz</td>
+</tr>
+<tr>
+<td>Geçerli yasalara uymak ve hukuki taleplere yanıt vermek</td>
+<td>Yasal yükümlülük</td>
+</tr>
+</tbody>
+</table>
+<p>Hakkınızda hukuki veya benzer şekilde önemli etkileri olan <strong>yalnızca otomatik kararlar vermeyiz</strong>. Skor ve plan <strong>yalnızca bilgilendirme amaçlıdır</strong>; tıbbi, psikolojik veya profesyonel bir tavsiye değildir.</p>
+<hr>
+<h2 id="4-biyometrik-veri-ozel-korumalar">4. Biyometrik veri — özel korumalar</h2>
+<p>Selfie'niz ve türetilen yüz işaret noktaları, GDPR m. 9 ve KVKK m. 6 uyarınca <strong>özel nitelikli (hassas) biyometrik veri</strong> kapsamındadır. Bu nedenle ek korumalar uygularız:</p>
+<ul>
+<li><strong>Açık rıza.</strong> İlk taramanızdan önce olumlu (affirmative) rızanızı isteriz. Rızanızı <strong>Ayarlar → Gizlilik kontrolleri</strong> üzerinden veya <strong>itapps.contac@gmail.com</strong> adresine e-posta göndererek dilediğiniz zaman geri çekebilirsiniz.</li>
+<li><strong>Önce cihazda.</strong> Yüz tespiti adımı cihazınızda çalışır. Varsayılan olarak bulut analiz yolu <strong>kapalıdır</strong> ve ham görüntünüz telefonunuzdan hiç ayrılmaz.</li>
+<li><strong>Saklama yok.</strong> Bulut yolu etkin olduğunda, belirli bir analiz için kullanılan selfie analiz tamamlandıktan sonra (genellikle saniyeler içinde) backend'imizden silinir.</li>
+<li><strong>Eğitim yok.</strong> Selfie'lerinizi veya türetilen metrikleri herhangi bir makine öğrenmesi modelini eğitmek için kullanmayız.</li>
+</ul>
+<hr>
+<h2 id="5-ucuncu-taraf-isleyenler-ve-verilerinizin-paylaslmas">5. Üçüncü taraf işleyenler ve verilerinizin paylaşılması</h2>
+<p>Kişisel bilgileri yalnızca aşağıda listelenen hizmet sağlayıcılarla, gizlilik ve veri korumasını gerektiren yazılı sözleşmeler altında paylaşırız. Bunlar bizim adımıza <strong>işleyen (processor)</strong> olarak hareket eder.</p>
+<table>
+<thead>
+<tr>
+<th>İşleyen</th>
+<th>Amaç</th>
+<th>Konum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Google — Gemini API</strong></td>
+<td>Bulut yolu etkinken bütünsel yüz analizi ve plan üretimi</td>
+<td>ABD / AEA</td>
+</tr>
+<tr>
+<td><strong>Apple App Store / Google Play</strong></td>
+<td>Uygulama dağıtımı, uygulama içi satın alma</td>
+<td>Global</td>
+</tr>
+<tr>
+<td><strong>RevenueCat</strong></td>
+<td>Abonelik makbuzu doğrulama</td>
+<td>ABD</td>
+</tr>
+<tr>
+<td><strong>Cloudflare Workers</strong></td>
+<td>Güvenli API proxy, hız sınırlama</td>
+<td>Global edge</td>
+</tr>
+</tbody>
+</table>
+<p>Şu anda üçüncü taraf analiz, atıf veya çökme raporlama hizmetleri kullanmıyoruz. Eklediğimizde bu Politikayı güncelleriz ve yasal olarak gerektiğinde rızanızı isteriz.</p>
+<p><strong>Kasım 2025 App Store gerekliliği.</strong> Selfie'nizi üçüncü taraf bir AI sistemine (Gemini) göndermeden önce, Apple'ın AI ifşa kuralı uyarınca uygulama içinde açık bir bildirim gösterir ve rızanızı alırız.</p>
+<p>Çapraz bağlamlı davranışsal reklamcılık (CCPA/CPRA terimleri) için kişisel bilgilerinizi <strong>satmayız</strong> veya "paylaşmayız". Reklam profilleri oluşturmayız.</p>
+<h3 id="uluslararas-aktarmlar">Uluslararası aktarımlar</h3>
+<p>Kişisel veriler ülkenizin dışına aktarılabilir — örneğin, Amerika Birleşik Devletleri'ne. Verileri AEA, BK veya Türkiye dışına aktardığımızda, Avrupa Komisyonu'nun <strong>Standart Sözleşme Maddeleri</strong>'ne (veya eşdeğer BK/Türkiye araçlarına) ek olarak teknik tedbirlere (aktarım sırasında ve durağan halde şifreleme) güveniriz.</p>
+<hr>
+<h2 id="6-verilerinizi-ne-kadar-sureyle-saklarz">6. Verilerinizi ne kadar süreyle saklarız</h2>
+<table>
+<thead>
+<tr>
+<th>Veri kategorisi</th>
+<th>Saklama</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Selfie görüntüleri (bulut analiz yolu)</td>
+<td>Analiz tamamlandıktan saniyeler sonra silinir</td>
+</tr>
+<tr>
+<td>Yüz metrikleri, skorlar ve planlar</td>
+<td>Cihazınızda saklanır; Ayarlar'dan <strong>Verilerimi sil</strong> seçeneğini kullandığınızda silinir</td>
+</tr>
+<tr>
+<td>Koç sohbet geçmişi</td>
+<td>Cihazınızda saklanır; Ayarlar'dan <strong>Verilerimi sil</strong> seçeneğini kullandığınızda silinir</td>
+</tr>
+<tr>
+<td>Anonim kurulum kimliği</td>
+<td>Backend'imizde 12 aya kadar saklanır, sonra otomatik olarak süresi dolar</td>
+</tr>
+<tr>
+<td>Abonelik / makbuz kayıtları</td>
+<td>Vergi ve muhasebe için yasal olarak gerekli olduğu sürece (10 yıla kadar) Apple/Google/RevenueCat tarafından tutulur</td>
+</tr>
+<tr>
+<td>Destek yazışmaları</td>
+<td>24 aya kadar, sonra silinir</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="7-haklarnz">7. Haklarınız</h2>
+<p>Bulunduğunuz yere bağlı olarak kişisel verileriniz üzerinde aşağıdaki haklara sahipsiniz. Bunlardan herhangi birini <strong>itapps.contac@gmail.com</strong> adresine e-posta göndererek veya uygulama içinde <strong>Ayarlar → Verilerimi sil</strong> düğmesini kullanarak kullanabilirsiniz.</p>
+<ul>
+<li><strong>Erişim</strong> — Kişisel verilerinizin bir kopyasını talep edin.</li>
+<li><strong>Düzeltme</strong> — Yanlış verilerin düzeltilmesini isteyin.</li>
+<li><strong>Silme / "Unutulma hakkı"</strong> — Verilerinizin silinmesini isteyin.</li>
+<li><strong>Kısıtlama</strong> — Belirli işleme faaliyetlerini durdurmamızı isteyin.</li>
+<li><strong>Taşınabilirlik</strong> — Verilerinizin makine tarafından okunabilir bir dışa aktarımını isteyin.</li>
+<li><strong>İtiraz</strong> — Meşru menfaate dayalı işlemeye itiraz edin.</li>
+<li><strong>Rızayı geri çekme</strong> — Biyometrik veya pazarlama rızanızı dilediğiniz zaman geri çekin. Bu, geri çekmeden önceki işlemenin hukukiliğini etkilemez.</li>
+<li><strong>Otomatik karar verme</strong> — Herhangi bir karar için insan incelemesi talep edebilirsiniz; Visara önemli etkileri olan yalnızca otomatik kararlar kullanmaz.</li>
+</ul>
+<p>Taleplere <strong>30 gün içinde</strong> yanıt veririz (karmaşık talepler için bir kez 60 gün uzatılabilir). Talepler aşırı olmadıkça ücret almayız.</p>
+<p><strong>Kaliforniya (CCPA / CPRA).</strong> Kaliforniya sakinleri ayrıca toplanan kişisel bilgilerin kategorilerini ve belirli parçalarını bilme, yanlış verileri düzeltme ve hassas kişisel bilgilerin kullanımını sınırlama haklarına sahiptir. Çapraz bağlamlı davranışsal reklamcılık için kişisel bilgileri satmaz veya paylaşmayız.</p>
+<p><strong>Denetim makamı.</strong> Yerel veri koruma makamınıza şikâyette bulunabilirsiniz — örneğin, Türkiye Kişisel Verileri Koruma Kurumu (KVKK Kurumu), İrlanda Veri Koruma Komisyonu (İrlanda üzerinden yönlendirilen AEA sakinleri için) veya BK ICO.</p>
+<hr>
+<h2 id="8-cocuklarn-gizliligi">8. Çocukların gizliliği</h2>
+<p>Visara App Store'da <strong>17+</strong> ve Google Play'de eşdeğeri olarak derecelendirilmiştir. Uygulama <strong>13 yaş altındaki kimseye yönelik değildir</strong> ve AB dijital rıza yaşı yasaları kapsamında 16 yaş altı (veya yerel olarak belirlenen 13–16 yaş) kullanıcıların ebeveyn rızası alması gerekir. Onboarding sırasında yaşı doğrulamak için gereken minimum bilgiyi toplarız. Bu Politikaya aykırı olarak bir çocuktan kişisel veri topladığımızı öğrenirsek derhal sileriz. Bir çocuğun verilerinin toplandığını düşünüyorsanız lütfen <strong>itapps.contac@gmail.com</strong> ile iletişime geçin.</p>
+<hr>
+<h2 id="9-guvenlik">9. Güvenlik</h2>
+<p>Kişisel bilgileri sektör standardı önlemlerle koruruz:</p>
+<ul>
+<li>Aktarım sırasında tüm veriler için Transport Layer Security (TLS 1.2+).</li>
+<li>Saklanan dosyalar ve veritabanı alanları için durağan halde şifreleme.</li>
+<li>Uygulama ile backend proxy'miz arasında imzalı, kısa ömürlü HMAC token'ları.</li>
+<li>İç sistemler için katı erişim kontrolleri ve denetim kayıtları.</li>
+<li>Düzenli bağımlılık taraması ve büyük sürümler için güvenlik incelemesi.</li>
+</ul>
+<p>Hiçbir sistem mükemmel derecede güvenli değildir. Hak ve özgürlüklerinize risk oluşturma olasılığı bulunan bir kişisel veri ihlali öğrenirsek, yetkili makamı 72 saat içinde bilgilendirir ve gerektiğinde etkilenen kullanıcıları gereksiz gecikme olmaksızın haberdar ederiz.</p>
+<hr>
+<h2 id="10-cerezler-ve-takip">10. Çerezler ve takip</h2>
+<p>Uygulamanın kendisi çerez kullanmaz. Bu Gizlilik Politikasını barındıran web sitesi, takip çerezi ayarlamayan ve analiz toplamayan statik bir sayfadır. Satış/paylaşımdan vazgeçme olarak <strong>Global Privacy Control (GPC)</strong> sinyallerine uyarız.</p>
+<hr>
+<h2 id="11-sorumluluk-reddi-yalnzca-bilgilendirme-amacldr">11. Sorumluluk reddi — yalnızca bilgilendirme amaçlıdır</h2>
+<p>Visara tarafından üretilen skorlar, alt metrikler ve planlar yalnızca <strong>kişisel gelişim ve eğlence rehberliği</strong> olarak sunulur. <strong>Tıbbi, dermatolojik, psikolojik, kozmetik veya tanısal bir tavsiye değildir</strong>. Fiziksel veya zihinsel sağlığınızla ilgili herhangi bir endişe için nitelikli bir profesyonele danışın.</p>
+<hr>
+<h2 id="12-bu-politikadaki-degisiklikler">12. Bu Politikadaki değişiklikler</h2>
+<p>Bu Politikayı değiştirirsek, yeni sürümü Uygulamada yayınlar ve <strong>"Son güncelleme"</strong> tarihini güncelleriz. Önemli değişiklikler uygulama içinde bir bildirimle vurgulanır. Değişiklikler yürürlüğe girdikten sonra Uygulamayı kullanmaya devam etmeniz, revize edilmiş Politikayı kabul ettiğiniz anlamına gelir.</p>
+<hr>
+<h2 id="13-diller">13. Diller</h2>
+<p>Bu Gizlilik Politikası, kolaylığınız için İngilizce, Türkçe, Almanca, İspanyolca, Fransızca ve Brezilya Portekizcesi olarak yayınlanmıştır. Çeviriler arasında herhangi bir farklılık olması durumunda <strong>bağlayıcı yasal metin İngilizce sürümdür</strong>.</p>
+<hr>
+<h2 id="14-iletisim">14. İletişim</h2>
+<p>Sorularınız, hak talepleriniz veya endişeleriniz mi var? Her mesajı okuyoruz.</p>
+<p><strong>E-posta:</strong> itapps.contac@gmail.com
+<strong>İşletmeci:</strong> IT Apps — Visara</p>
+
+    <footer>
+      <span>© 2026 IT Apps · Visara</span>
+      <span><a href="mailto:itapps.contac@gmail.com">itapps.contac@gmail.com</a></span>
+    </footer>
+  </main>
+</body>
+</html>

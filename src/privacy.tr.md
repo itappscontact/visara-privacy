@@ -3,7 +3,7 @@
 **Yürürlük tarihi:** 29 Nisan 2026
 **Son güncelleme:** 29 Nisan 2026
 **Veri sorumlusu:** IT Apps (Visara mobil uygulamasının işletmecisi)
-**İletişim:** itapps.contac@gmail.com
+**İletişim:** itapps.contact@gmail.com
 
 Bu Gizlilik Politikası, Visara mobil uygulamasını ("**Uygulama**") kullandığınızda Visara'nın ("**Visara**", "**biz**") hangi kişisel verileri topladığını, nasıl kullandığını, kimlerle paylaştığını ve sahip olduğunuz hakları açıklar. Visara, varsayılan olarak veri toplamayı en aza indirecek ve biyometrik bilgileri mümkün olduğunca cihazda işleyecek şekilde tasarlanmıştır.
 
@@ -13,7 +13,7 @@ Bu Politikayı kabul etmiyorsanız lütfen Uygulamayı kullanmayın.
 
 ## 1. Biz kimiz
 
-Visara, yapay zekâ destekli bir glow-up koçudur. Bir selfie çekersiniz; Uygulama bir skor, alt metrikler ve kişiselleştirilmiş haftalık bir gelişim planı üretir. Uygulama **IT Apps** tarafından işletilir ve **itapps.contac@gmail.com** adresinden ulaşılabilir.
+Visara, yapay zekâ destekli bir glow-up koçudur. Bir selfie çekersiniz; Uygulama bir skor, alt metrikler ve kişiselleştirilmiş haftalık bir gelişim planı üretir. Uygulama **IT Apps** tarafından işletilir ve **itapps.contact@gmail.com** adresinden ulaşılabilir.
 
 Avrupa Ekonomik Alanı (AEA), Birleşik Krallık ve Türkiye'deki kullanıcılar için IT Apps, aşağıda açıklanan kişisel verilerin **veri sorumlusudur**.
 
@@ -27,7 +27,7 @@ Avrupa Ekonomik Alanı (AEA), Birleşik Krallık ve Türkiye'deki kullanıcılar
 - **Selfie / yüz fotoğrafı.** Bir analiz talep ettiğinizde cihazınızın kamerasından çekilir.
 - **Koç mesajları.** Opsiyonel AI koç özelliğine gönderdiğiniz metin.
 - **Hesap kimlikleri** (hesap oluşturursanız). Cihazınızda üretilen takma adlı (pseudonymous) bir kurulum kimliği. Yasal adınızı **istemiyoruz**.
-- **Destek yazışmaları.** **itapps.contac@gmail.com** adresine bize gönderdiğiniz her şey (e-posta adresi, mesaj gövdesi, ekler).
+- **Destek yazışmaları.** **itapps.contact@gmail.com** adresine bize gönderdiğiniz her şey (e-posta adresi, mesaj gövdesi, ekler).
 
 ### 2.2. Selfie'nizden türettiğimiz bilgiler
 
@@ -71,7 +71,7 @@ Hakkınızda hukuki veya benzer şekilde önemli etkileri olan **yalnızca otoma
 
 Selfie'niz ve türetilen yüz işaret noktaları, GDPR m. 9 ve KVKK m. 6 uyarınca **özel nitelikli (hassas) biyometrik veri** kapsamındadır. Bu nedenle ek korumalar uygularız:
 
-- **Açık rıza.** İlk taramanızdan önce olumlu (affirmative) rızanızı isteriz. Rızanızı **Ayarlar → Gizlilik kontrolleri** üzerinden veya **itapps.contac@gmail.com** adresine e-posta göndererek dilediğiniz zaman geri çekebilirsiniz.
+- **Açık rıza.** İlk taramanızdan önce olumlu (affirmative) rızanızı isteriz. Rızanızı **Ayarlar → Gizlilik kontrolleri** üzerinden veya **itapps.contact@gmail.com** adresine e-posta göndererek dilediğiniz zaman geri çekebilirsiniz.
 - **Önce cihazda.** Yüz tespiti adımı cihazınızda çalışır. Varsayılan olarak bulut analiz yolu **kapalıdır** ve ham görüntünüz telefonunuzdan hiç ayrılmaz.
 - **Saklama yok.** Bulut yolu etkin olduğunda, belirli bir analiz için kullanılan selfie analiz tamamlandıktan sonra (genellikle saniyeler içinde) backend'imizden silinir.
 - **Eğitim yok.** Selfie'lerinizi veya türetilen metrikleri herhangi bir makine öğrenmesi modelini eğitmek için kullanmayız.
@@ -116,7 +116,7 @@ Kişisel veriler ülkenizin dışına aktarılabilir — örneğin, Amerika Birl
 
 ## 7. Haklarınız
 
-Bulunduğunuz yere bağlı olarak kişisel verileriniz üzerinde aşağıdaki haklara sahipsiniz. Bunlardan herhangi birini **itapps.contac@gmail.com** adresine e-posta göndererek veya uygulama içinde **Ayarlar → Verilerimi sil** düğmesini kullanarak kullanabilirsiniz.
+Bulunduğunuz yere bağlı olarak kişisel verileriniz üzerinde aşağıdaki haklara sahipsiniz. Bunlardan herhangi birini **itapps.contact@gmail.com** adresine e-posta göndererek veya uygulama içinde **Ayarlar → Verilerimi sil** düğmesini kullanarak kullanabilirsiniz.
 
 - **Erişim** — Kişisel verilerinizin bir kopyasını talep edin.
 - **Düzeltme** — Yanlış verilerin düzeltilmesini isteyin.
@@ -137,7 +137,7 @@ Taleplere **30 gün içinde** yanıt veririz (karmaşık talepler için bir kez 
 
 ## 8. Çocukların gizliliği
 
-Visara App Store'da **17+** ve Google Play'de eşdeğeri olarak derecelendirilmiştir. Uygulama **13 yaş altındaki kimseye yönelik değildir** ve AB dijital rıza yaşı yasaları kapsamında 16 yaş altı (veya yerel olarak belirlenen 13–16 yaş) kullanıcıların ebeveyn rızası alması gerekir. Onboarding sırasında yaşı doğrulamak için gereken minimum bilgiyi toplarız. Bu Politikaya aykırı olarak bir çocuktan kişisel veri topladığımızı öğrenirsek derhal sileriz. Bir çocuğun verilerinin toplandığını düşünüyorsanız lütfen **itapps.contac@gmail.com** ile iletişime geçin.
+Visara App Store'da **17+** ve Google Play'de eşdeğeri olarak derecelendirilmiştir. Uygulama **13 yaş altındaki kimseye yönelik değildir** ve AB dijital rıza yaşı yasaları kapsamında 16 yaş altı (veya yerel olarak belirlenen 13–16 yaş) kullanıcıların ebeveyn rızası alması gerekir. Onboarding sırasında yaşı doğrulamak için gereken minimum bilgiyi toplarız. Bu Politikaya aykırı olarak bir çocuktan kişisel veri topladığımızı öğrenirsek derhal sileriz. Bir çocuğun verilerinin toplandığını düşünüyorsanız lütfen **itapps.contact@gmail.com** ile iletişime geçin.
 
 ---
 
@@ -183,5 +183,5 @@ Bu Gizlilik Politikası, kolaylığınız için İngilizce, Türkçe, Almanca, �
 
 Sorularınız, hak talepleriniz veya endişeleriniz mi var? Her mesajı okuyoruz.
 
-**E-posta:** itapps.contac@gmail.com
+**E-posta:** itapps.contact@gmail.com
 **İşletmeci:** IT Apps — Visara

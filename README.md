@@ -1,7 +1,7 @@
 # visara-privacy
 
 Public Privacy Policy site for the **Visara** mobile app.
-Operated by **IT Apps** · contact: [itapps.contac@gmail.com](mailto:itapps.contac@gmail.com).
+Operated by **IT Apps** · contact: [itapps.contact@gmail.com](mailto:itapps.contact@gmail.com).
 
 Live URLs (after GitHub Pages is enabled, see below):
 

@@ -234,7 +234,7 @@ PAGE_TEMPLATE = """<!doctype html>
 
     <footer>
       <span>© 2026 IT Apps · Visara</span>
-      <span><a href="mailto:itapps.contac@gmail.com">itapps.contac@gmail.com</a></span>
+      <span><a href="mailto:itapps.contact@gmail.com">itapps.contact@gmail.com</a></span>
     </footer>
   </main>
 </body>
@@ -387,7 +387,7 @@ INDEX_TEMPLATE = """<!doctype html>
     <div class="langs">{lang_buttons}</div>
 
     <footer>
-      Operated by IT Apps · <a href="mailto:itapps.contac@gmail.com">itapps.contac@gmail.com</a>
+      Operated by IT Apps · <a href="mailto:itapps.contact@gmail.com">itapps.contact@gmail.com</a>
     </footer>
   </main>
 </body>

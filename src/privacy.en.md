@@ -3,7 +3,7 @@
 **Effective date:** 29 April 2026
 **Last updated:** 29 April 2026
 **Controller:** IT Apps (operator of the Visara mobile application)
-**Contact:** itapps.contac@gmail.com
+**Contact:** itapps.contact@gmail.com
 
 This Privacy Policy explains what personal information Visara ("**Visara**", "**we**", "**us**") collects when you use the Visara mobile application (the "**App**"), how we use it, who we share it with, and the rights you have. Visara is designed to minimise data collection by default and to process biometric information on-device whenever possible.
 
@@ -13,7 +13,7 @@ If you do not agree with this Policy, please do not use the App.
 
 ## 1. Who we are
 
-Visara is an AI glow-up coach. You take a selfie; the App produces a score, sub-metrics, and a personalised weekly improvement plan. The App is operated by **IT Apps**, reachable at **itapps.contac@gmail.com**.
+Visara is an AI glow-up coach. You take a selfie; the App produces a score, sub-metrics, and a personalised weekly improvement plan. The App is operated by **IT Apps**, reachable at **itapps.contact@gmail.com**.
 
 For European Economic Area (EEA), United Kingdom, and Türkiye users, IT Apps is the **data controller** of the personal information described below.
 
@@ -27,7 +27,7 @@ For European Economic Area (EEA), United Kingdom, and Türkiye users, IT Apps is
 - **Selfie / face photo.** Captured from your device camera when you request an analysis.
 - **Coach messages.** Text you send to the optional AI coach feature.
 - **Account identifiers** (if you create an account). A pseudonymous install ID generated on your device. We do **not** ask for your legal name.
-- **Support correspondence.** Any content you send us at **itapps.contac@gmail.com** (email address, message body, attachments).
+- **Support correspondence.** Any content you send us at **itapps.contact@gmail.com** (email address, message body, attachments).
 
 ### 2.2. Information we derive from your selfie
 
@@ -71,7 +71,7 @@ We do **not** make solely automated decisions with legal or similarly significan
 
 Your selfie and the derived facial landmarks are **special-category biometric data** under GDPR Art. 9 and sensitive personal data under KVKK Art. 6. We therefore apply extra protections:
 
-- **Explicit consent.** Before your first scan we ask for your affirmative consent. You can withdraw it at any time from **Settings → Privacy controls** or by emailing **itapps.contac@gmail.com**.
+- **Explicit consent.** Before your first scan we ask for your affirmative consent. You can withdraw it at any time from **Settings → Privacy controls** or by emailing **itapps.contact@gmail.com**.
 - **On-device first.** The face detection step runs on your device. By default the cloud analysis path is disabled and your raw image never leaves your phone.
 - **No retention.** When the cloud path is enabled, the selfie used for a given analysis is deleted from our backend as soon as the analysis is returned (typically within seconds).
 - **No training.** We do not use your selfies or derived metrics to train any machine-learning model.
@@ -116,7 +116,7 @@ Personal data may be transferred outside your country — for example, to the Un
 
 ## 7. Your rights
 
-Depending on where you live, you have the following rights over your personal data. You can exercise any of these by emailing **itapps.contac@gmail.com** or using the in-app **Settings → Delete my data** button.
+Depending on where you live, you have the following rights over your personal data. You can exercise any of these by emailing **itapps.contact@gmail.com** or using the in-app **Settings → Delete my data** button.
 
 - **Access** — Ask for a copy of your personal data.
 - **Rectification** — Ask us to correct inaccurate data.
@@ -137,7 +137,7 @@ We will respond within **30 days** (extendable once by 60 days for complex reque
 
 ## 8. Children's privacy
 
-Visara is rated **17+** on the App Store and the equivalent on Google Play. The App is **not intended for anyone under 13**, and under EU age-of-digital-consent laws users under 16 (or the age set locally — 13 to 16) must obtain parental consent. We collect the minimum information necessary to verify age during onboarding. If we learn that we have collected personal data from a child in violation of this Policy, we will delete it promptly. Please contact **itapps.contac@gmail.com** if you believe a child's data has been collected.
+Visara is rated **17+** on the App Store and the equivalent on Google Play. The App is **not intended for anyone under 13**, and under EU age-of-digital-consent laws users under 16 (or the age set locally — 13 to 16) must obtain parental consent. We collect the minimum information necessary to verify age during onboarding. If we learn that we have collected personal data from a child in violation of this Policy, we will delete it promptly. Please contact **itapps.contact@gmail.com** if you believe a child's data has been collected.
 
 ---
 
@@ -183,5 +183,5 @@ This Privacy Policy is published in English, Turkish, German, Spanish, French an
 
 Questions, rights requests, or concerns? We read every message.
 
-**Email:** itapps.contac@gmail.com
+**Email:** itapps.contact@gmail.com
 **Operator:** IT Apps — Visara

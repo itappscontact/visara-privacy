@@ -3,7 +3,7 @@
 **Fecha de entrada en vigor:** 29 de abril de 2026
 **Última actualización:** 29 de abril de 2026
 **Responsable del tratamiento:** IT Apps (operador de la aplicación móvil Visara)
-**Contacto:** itapps.contac@gmail.com
+**Contacto:** itapps.contact@gmail.com
 
 Esta Política de Privacidad explica qué información personal recopila Visara («**Visara**», «**nosotros**», «**nos**») cuando utilizas la aplicación móvil Visara (la «**App**»), cómo la usamos, con quién la compartimos y los derechos que tienes. Visara está diseñada para minimizar la recopilación de datos por defecto y para procesar la información biométrica en el dispositivo siempre que sea posible.
 
@@ -13,7 +13,7 @@ Si no estás de acuerdo con esta Política, por favor no utilices la App.
 
 ## 1. Quiénes somos
 
-Visara es un coach de glow-up con IA. Te haces un selfie; la App produce una puntuación, submétricas y un plan de mejora semanal personalizado. La App está operada por **IT Apps**, contactable en **itapps.contac@gmail.com**.
+Visara es un coach de glow-up con IA. Te haces un selfie; la App produce una puntuación, submétricas y un plan de mejora semanal personalizado. La App está operada por **IT Apps**, contactable en **itapps.contact@gmail.com**.
 
 Para usuarios del Espacio Económico Europeo (EEE), Reino Unido y Türkiye, IT Apps es el **responsable del tratamiento** de la información personal descrita a continuación.
 
@@ -27,7 +27,7 @@ Para usuarios del Espacio Económico Europeo (EEE), Reino Unido y Türkiye, IT A
 - **Selfie / foto de la cara.** Capturada con la cámara de tu dispositivo cuando solicitas un análisis.
 - **Mensajes al coach.** Texto que envías a la función opcional de coach con IA.
 - **Identificadores de cuenta** (si creas una cuenta). Un ID de instalación pseudónimo generado en tu dispositivo. **No** te pedimos tu nombre legal.
-- **Correspondencia de soporte.** Cualquier contenido que nos envíes a **itapps.contac@gmail.com** (dirección de correo, cuerpo del mensaje, adjuntos).
+- **Correspondencia de soporte.** Cualquier contenido que nos envíes a **itapps.contact@gmail.com** (dirección de correo, cuerpo del mensaje, adjuntos).
 
 ### 2.2. Información que derivamos de tu selfie
 
@@ -71,7 +71,7 @@ Usamos tu información solo para los fines indicados a continuación y solo dura
 
 Tu selfie y los puntos de referencia faciales derivados son **datos biométricos de categoría especial** según el Art. 9 del RGPD y datos personales sensibles según el Art. 6 de la KVKK. Por ello aplicamos protecciones adicionales:
 
-- **Consentimiento explícito.** Antes de tu primer escaneo solicitamos tu consentimiento afirmativo. Puedes retirarlo en cualquier momento desde **Ajustes → Controles de privacidad** o escribiendo a **itapps.contac@gmail.com**.
+- **Consentimiento explícito.** Antes de tu primer escaneo solicitamos tu consentimiento afirmativo. Puedes retirarlo en cualquier momento desde **Ajustes → Controles de privacidad** o escribiendo a **itapps.contact@gmail.com**.
 - **Primero en el dispositivo.** El paso de detección facial se ejecuta en tu dispositivo. Por defecto, la vía de análisis en la nube está desactivada y tu imagen original nunca sale de tu teléfono.
 - **Sin retención.** Cuando la vía en la nube está habilitada, el selfie usado para un análisis se elimina de nuestro backend en cuanto se devuelve el análisis (típicamente en segundos).
 - **Sin entrenamiento.** No usamos tus selfies ni las métricas derivadas para entrenar ningún modelo de aprendizaje automático.
@@ -116,7 +116,7 @@ Los datos personales pueden transferirse fuera de tu país — por ejemplo, a Es
 
 ## 7. Tus derechos
 
-Según donde residas, tienes los siguientes derechos sobre tus datos personales. Puedes ejercerlos enviando un correo a **itapps.contac@gmail.com** o usando el botón **Ajustes → Eliminar mis datos** dentro de la App.
+Según donde residas, tienes los siguientes derechos sobre tus datos personales. Puedes ejercerlos enviando un correo a **itapps.contact@gmail.com** o usando el botón **Ajustes → Eliminar mis datos** dentro de la App.
 
 - **Acceso** — Pide una copia de tus datos personales.
 - **Rectificación** — Pide que corrijamos datos inexactos.
@@ -137,7 +137,7 @@ Responderemos en **30 días** (prorrogables una vez por 60 días para solicitude
 
 ## 8. Privacidad de los menores
 
-Visara está clasificada **17+** en el App Store y equivalente en Google Play. La App **no está dirigida a menores de 13 años**, y conforme a las leyes de la UE sobre la edad de consentimiento digital los usuarios menores de 16 años (o la edad establecida localmente — entre 13 y 16) deben obtener el consentimiento parental. Recopilamos la información mínima necesaria para verificar la edad durante el onboarding. Si descubrimos que hemos recopilado datos personales de un menor en violación de esta Política, los eliminaremos de inmediato. Por favor, contacta con **itapps.contac@gmail.com** si crees que se han recopilado datos de un menor.
+Visara está clasificada **17+** en el App Store y equivalente en Google Play. La App **no está dirigida a menores de 13 años**, y conforme a las leyes de la UE sobre la edad de consentimiento digital los usuarios menores de 16 años (o la edad establecida localmente — entre 13 y 16) deben obtener el consentimiento parental. Recopilamos la información mínima necesaria para verificar la edad durante el onboarding. Si descubrimos que hemos recopilado datos personales de un menor en violación de esta Política, los eliminaremos de inmediato. Por favor, contacta con **itapps.contact@gmail.com** si crees que se han recopilado datos de un menor.
 
 ---
 
@@ -183,5 +183,5 @@ Esta Política de Privacidad se publica en inglés, turco, alemán, español, fr
 
 ¿Preguntas, solicitudes de derechos o inquietudes? Leemos cada mensaje.
 
-**Correo:** itapps.contac@gmail.com
+**Correo:** itapps.contact@gmail.com
 **Operador:** IT Apps — Visara

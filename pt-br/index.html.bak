@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Política de Privacidade — Visara</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="index,follow" />
+  <meta name="description" content="Como a Visara coleta, usa e protege suas informações. Conforme RGPD / LGPD / KVKK / CCPA." />
+  <link rel="canonical" href="https://itappscontact.github.io/visara-privacy/pt-br/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" />
+  <style>
+    :root {
+      --bg-primary:   #0B0B10;
+      --bg-secondary: #15151C;
+      --text-primary: #F4F1EA;
+      --text-secondary: #B8B3A8;
+      --text-tertiary: #6B6760;
+      --accent: #C9A87C;
+      --accent-soft: #FFB6A3;
+      --border: rgba(255,255,255,0.08);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   Roboto, "Helvetica Neue", sans-serif;
+      font-size: 17px;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 22px 96px;
+    }
+    header {
+      padding: 16px 0 32px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    header .brand {
+      font-family: "Fraunces", serif;
+      font-weight: 500;
+      font-size: 26px;
+      letter-spacing: -0.01em;
+      color: inherit;
+      text-decoration: none;
+    }
+    .lang-picker {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+      font-size: 14px;
+    }
+    .lang-picker a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+    .lang-picker a:hover {
+      color: var(--text-primary);
+      background: var(--bg-secondary);
+    }
+    .lang-picker a.current {
+      color: var(--text-primary);
+      background: var(--bg-secondary);
+    }
+    h1 {
+      font-family: "Fraunces", serif;
+      font-weight: 500;
+      font-size: 38px;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin: 0 0 16px;
+    }
+    h2 {
+      font-family: "Fraunces", serif;
+      font-weight: 500;
+      font-size: 24px;
+      letter-spacing: -0.015em;
+      margin: 44px 0 14px;
+    }
+    h3 {
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      font-size: 17px;
+      margin: 28px 0 10px;
+      color: var(--text-primary);
+    }
+    p, ul, ol { color: var(--text-primary); }
+    p + p, p + ul, p + ol, ul + p, ol + p { margin-top: 12px; }
+    ul, ol { padding-left: 22px; }
+    li { margin: 5px 0; }
+    strong { color: var(--text-primary); font-weight: 600; }
+    em { color: var(--text-primary); font-style: italic; }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    a:hover { color: var(--accent-soft); }
+    hr {
+      border: 0;
+      height: 1px;
+      background: var(--border);
+      margin: 36px 0;
+    }
+    code {
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: "Geist Mono", ui-monospace, Menlo, Consolas, monospace;
+      font-size: 15px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+      font-size: 14.5px;
+      display: block;
+      overflow-x: auto;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      color: var(--text-secondary);
+      font-weight: 500;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    blockquote {
+      border-left: 2px solid var(--accent);
+      margin: 14px 0;
+      padding: 4px 0 4px 14px;
+      color: var(--text-secondary);
+    }
+    .meta {
+      color: var(--text-tertiary);
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+    footer {
+      margin-top: 64px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      color: var(--text-tertiary);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    footer a { color: var(--text-secondary); }
+    @media (max-width: 480px) {
+      main { padding: 28px 18px 80px; }
+      h1 { font-size: 32px; }
+      h2 { font-size: 21px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../" class="brand">Visara</a>
+      <nav class="lang-picker"><a href="../en/">English</a>
+      <a href="../tr/">Türkçe</a>
+      <a href="../de/">Deutsch</a>
+      <a href="../es/">Español</a>
+      <a href="../fr/">Français</a>
+      <a href="../pt-br/" class="current">Português (Brasil)</a></nav>
+    </header>
+
+    <h1 id="visara-politica-de-privacidade">Visara — Política de Privacidade</h1>
+<p class="meta"><strong>Data de vigência:</strong> 29 de abril de 2026
+<strong>Última atualização:</strong> 29 de abril de 2026
+<strong>Controlador:</strong> IT Apps (operador da aplicação móvel Visara)
+<strong>Contato:</strong> itapps.contac@gmail.com</p>
+<p>Esta Política de Privacidade explica quais informações pessoais a Visara ("<strong>Visara</strong>", "<strong>nós</strong>") coleta quando você usa a aplicação móvel Visara (o "<strong>App</strong>"), como as utilizamos, com quem as compartilhamos e os direitos que você tem. A Visara é projetada para minimizar a coleta de dados por padrão e para processar informações biométricas no dispositivo sempre que possível.</p>
+<p>Se você não concordar com esta Política, por favor não utilize o App.</p>
+<hr>
+<h2 id="1-quem-somos">1. Quem somos</h2>
+<p>A Visara é um coach de glow-up com IA. Você tira uma selfie; o App produz uma pontuação, submétricas e um plano semanal de melhoria personalizado. O App é operado pela <strong>IT Apps</strong>, contatável em <strong>itapps.contac@gmail.com</strong>.</p>
+<p>Para usuários do Espaço Econômico Europeu (EEE), Reino Unido e Türkiye, a IT Apps é o <strong>controlador de dados</strong> das informações pessoais descritas abaixo. Para usuários no Brasil, a IT Apps é o <strong>controlador</strong> nos termos da Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018).</p>
+<hr>
+<h2 id="2-informacoes-que-coletamos">2. Informações que coletamos</h2>
+<h3 id="21-informacoes-que-voce-nos-fornece-diretamente">2.1. Informações que você nos fornece diretamente</h3>
+<ul>
+<li><strong>Respostas de onboarding.</strong> Faixa etária, gênero (ou "prefiro não dizer") e seleções de objetivos durante o onboarding. Armazenadas no seu dispositivo.</li>
+<li><strong>Selfie / foto do rosto.</strong> Capturada pela câmera do seu dispositivo quando você solicita uma análise.</li>
+<li><strong>Mensagens ao coach.</strong> Texto que você envia para o recurso opcional de coach com IA.</li>
+<li><strong>Identificadores de conta</strong> (caso você crie uma conta). Um ID de instalação pseudônimo gerado no seu dispositivo. <strong>Não</strong> pedimos seu nome legal.</li>
+<li><strong>Correspondência de suporte.</strong> Qualquer conteúdo que você nos envia em <strong>itapps.contac@gmail.com</strong> (endereço de e-mail, corpo da mensagem, anexos).</li>
+</ul>
+<h3 id="22-informacoes-que-derivamos-da-sua-selfie">2.2. Informações que derivamos da sua selfie</h3>
+<ul>
+<li><strong>Pontos de referência faciais e métricas geométricas.</strong> Detectados <strong>no seu dispositivo</strong> usando Google ML Kit Face Detection (Android) ou Apple Vision (iOS) — por exemplo, taxa de simetria, ângulo da mandíbula, inclinação cantal, probabilidade de sorriso. São valores numéricos, não imagens.</li>
+<li><strong>Pontuação holística e plano.</strong> Geradas inteiramente no seu dispositivo por um motor de modelos determinístico ou — quando o caminho de análise em nuvem está habilitado — enviando sua selfie e as métricas derivadas ao nosso operador (Google — Gemini API) por meio do nosso proxy de backend seguro. Na primeira vez que o caminho em nuvem é usado, um aviso é exibido no App e você pode recusar.</li>
+</ul>
+<h3 id="23-informacoes-coletadas-automaticamente">2.3. Informações coletadas automaticamente</h3>
+<ul>
+<li><strong>Dados de dispositivo e diagnóstico.</strong> Sistema operacional, versão do App, modelo do dispositivo, idioma e logs de falhas <strong>permanecem no seu dispositivo</strong>, salvo se você optar por compartilhá-los.</li>
+<li><strong>Dados de assinatura e compra.</strong> Geridos pela Apple/Google e pelo nosso processador de assinaturas (RevenueCat). Recebemos um ID de usuário pseudônimo, plano, status do teste, data de renovação e resultado de validação do recibo — <strong>não</strong> o número completo do seu cartão.</li>
+</ul>
+<h3 id="24-informacoes-que-nao-coletamos">2.4. Informações que <strong>não</strong> coletamos</h3>
+<ul>
+<li>Não coletamos localização GPS precisa, contatos, áudio do microfone, SMS, registros de chamadas nem grafo social.</li>
+<li>Não usamos identificadores publicitários (IDFA / Android Advertising ID).</li>
+<li>Não exibimos anúncios para você.</li>
+<li>Não vendemos informações pessoais.</li>
+<li>Não usamos suas selfies para treinar nenhum modelo de IA.</li>
+</ul>
+<hr>
+<h2 id="3-como-usamos-suas-informacoes">3. Como usamos suas informações</h2>
+<p>Usamos suas informações apenas para os fins indicados abaixo e somente pelo tempo necessário.</p>
+<table>
+<thead>
+<tr>
+<th>Finalidade</th>
+<th>Base legal (EEE / RU / Türkiye / LGPD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gerar sua pontuação, submétricas e plano</td>
+<td>Execução de contrato (Art. 6.1.b RGPD; Art. 7º, V LGPD)</td>
+</tr>
+<tr>
+<td>Processar sua selfie como <strong>dado biométrico</strong> para análise</td>
+<td><strong>Consentimento explícito</strong> (Art. 9.2.a RGPD; Art. 11, II "a" LGPD). Você pode retirar o consentimento a qualquer momento.</td>
+</tr>
+<tr>
+<td>Operar, manter e proteger o App</td>
+<td>Legítimo interesse (Art. 6.1.f RGPD; Art. 7º, IX LGPD) — prestar um serviço seguro</td>
+</tr>
+<tr>
+<td>Detectar uso indevido, fraude ou violações de política</td>
+<td>Legítimo interesse / obrigação legal</td>
+</tr>
+<tr>
+<td>Processar pagamentos de assinatura e validar recibos</td>
+<td>Execução de contrato</td>
+</tr>
+<tr>
+<td>Enviar notificações opcionais do produto (p. ex. "hora do seu re-scan semanal")</td>
+<td>Consentimento — desativável nas configurações do sistema</td>
+</tr>
+<tr>
+<td>Cumprir a lei aplicável, atender a solicitações legais</td>
+<td>Obrigação legal</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Não</strong> tomamos decisões unicamente automatizadas com efeitos jurídicos ou similarmente significativos sobre você. A pontuação e o plano são <strong>apenas informativos</strong>, não constituem aconselhamento médico, psicológico ou profissional.</p>
+<hr>
+<h2 id="4-dados-biometricos-protecoes-especiais">4. Dados biométricos — proteções especiais</h2>
+<p>Sua selfie e os pontos de referência faciais derivados são <strong>dados biométricos de categoria especial</strong> nos termos do Art. 9 do RGPD, dados sensíveis nos termos do Art. 11 da LGPD e dados pessoais sensíveis nos termos do Art. 6 da KVKK. Por isso aplicamos proteções adicionais:</p>
+<ul>
+<li><strong>Consentimento explícito.</strong> Antes do seu primeiro scan pedimos seu consentimento afirmativo. Você pode retirá-lo a qualquer momento em <strong>Configurações → Controles de privacidade</strong> ou enviando e-mail para <strong>itapps.contac@gmail.com</strong>.</li>
+<li><strong>Primeiro no dispositivo.</strong> A etapa de detecção facial roda no seu dispositivo. Por padrão, o caminho de análise em nuvem está desabilitado e sua imagem original nunca sai do seu telefone.</li>
+<li><strong>Sem retenção.</strong> Quando o caminho em nuvem está habilitado, a selfie usada para uma análise é excluída do nosso backend assim que a análise é retornada (geralmente em segundos).</li>
+<li><strong>Sem treinamento.</strong> Não usamos suas selfies nem as métricas derivadas para treinar nenhum modelo de aprendizado de máquina.</li>
+</ul>
+<hr>
+<h2 id="5-operadores-terceiros-e-divulgacao-dos-seus-dados">5. Operadores terceiros e divulgação dos seus dados</h2>
+<p>Compartilhamos informações pessoais apenas com os fornecedores listados abaixo e somente sob contratos escritos que exigem confidencialidade e proteção de dados. Eles atuam como <strong>operadores</strong> em nosso nome.</p>
+<table>
+<thead>
+<tr>
+<th>Operador</th>
+<th>Finalidade</th>
+<th>Localização</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Google — Gemini API</strong></td>
+<td>Análise facial holística e geração do plano quando o caminho em nuvem está habilitado</td>
+<td>EUA / EEE</td>
+</tr>
+<tr>
+<td><strong>Apple App Store / Google Play</strong></td>
+<td>Distribuição do App, compras no App</td>
+<td>Global</td>
+</tr>
+<tr>
+<td><strong>RevenueCat</strong></td>
+<td>Validação de recibos de assinatura</td>
+<td>EUA</td>
+</tr>
+<tr>
+<td><strong>Cloudflare Workers</strong></td>
+<td>Proxy de API seguro, limitação de taxa</td>
+<td>Edge global</td>
+</tr>
+</tbody>
+</table>
+<p>Atualmente não usamos serviços terceirizados de analítica, atribuição ou relatórios de falhas. Se adicionarmos algum, atualizaremos esta Política e, quando legalmente exigido, solicitaremos seu consentimento.</p>
+<p><strong>Requisito da App Store de novembro de 2025.</strong> Antes de enviar sua selfie a um sistema de IA de terceiros (Gemini), exibimos um aviso explícito no App e obtemos seu consentimento, conforme a diretriz de divulgação de IA da Apple.</p>
+<p><strong>Não vendemos</strong> nem "compartilhamos" suas informações pessoais para publicidade comportamental cross-context (termos da CCPA/CPRA). Não construímos perfis publicitários.</p>
+<h3 id="transferencias-internacionais">Transferências internacionais</h3>
+<p>Dados pessoais podem ser transferidos para fora do seu país — por exemplo, para os Estados Unidos. Quando transferimos dados para fora do EEE, RU ou Türkiye, contamos com as <strong>Cláusulas Contratuais Padrão</strong> da Comissão Europeia (ou os instrumentos equivalentes do RU/Türkiye) junto com medidas técnicas suplementares (criptografia em trânsito e em repouso). Para usuários no Brasil, transferências internacionais seguem o Art. 33 da LGPD com salvaguardas adequadas.</p>
+<hr>
+<h2 id="6-por-quanto-tempo-guardamos-seus-dados">6. Por quanto tempo guardamos seus dados</h2>
+<table>
+<thead>
+<tr>
+<th>Categoria de dados</th>
+<th>Retenção</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Imagens de selfie (caminho de análise em nuvem)</td>
+<td>Excluídas em segundos após a conclusão da análise</td>
+</tr>
+<tr>
+<td>Métricas faciais, pontuações e planos</td>
+<td>Armazenadas no seu dispositivo; excluídas ao escolher <strong>Excluir meus dados</strong> em Configurações</td>
+</tr>
+<tr>
+<td>Histórico de chat do coach</td>
+<td>Armazenado no seu dispositivo; excluído ao escolher <strong>Excluir meus dados</strong> em Configurações</td>
+</tr>
+<tr>
+<td>ID de instalação anônimo</td>
+<td>Até 12 meses no nosso backend, depois expira automaticamente</td>
+</tr>
+<tr>
+<td>Registros de assinatura / recibos</td>
+<td>Pelo tempo legalmente exigido para fins fiscais e contábeis (até 10 anos), mantidos pela Apple/Google/RevenueCat</td>
+</tr>
+<tr>
+<td>Correspondência de suporte</td>
+<td>Até 24 meses, depois excluída</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="7-seus-direitos">7. Seus direitos</h2>
+<p>Dependendo de onde você mora, você possui os seguintes direitos sobre seus dados pessoais. Você pode exercê-los enviando um e-mail para <strong>itapps.contac@gmail.com</strong> ou usando o botão <strong>Configurações → Excluir meus dados</strong> dentro do App.</p>
+<ul>
+<li><strong>Acesso</strong> — Solicite uma cópia dos seus dados pessoais.</li>
+<li><strong>Retificação / correção</strong> — Solicite a correção de dados imprecisos.</li>
+<li><strong>Eliminação / "Direito ao esquecimento"</strong> — Solicite a exclusão dos seus dados.</li>
+<li><strong>Limitação</strong> — Solicite a pausa de certos tratamentos.</li>
+<li><strong>Portabilidade</strong> — Solicite uma exportação legível por máquina dos seus dados.</li>
+<li><strong>Oposição</strong> — Oponha-se ao tratamento baseado em legítimo interesse.</li>
+<li><strong>Retirada do consentimento</strong> — Retire o consentimento biométrico ou de marketing a qualquer momento. Isso não afeta a licitude do tratamento anterior à retirada.</li>
+<li><strong>Decisões automatizadas</strong> — Você pode solicitar revisão humana de qualquer decisão; a Visara não usa decisões unicamente automatizadas com efeitos significativos.</li>
+<li><strong>Direitos sob a LGPD</strong> — confirmação da existência de tratamento, anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade, informações sobre uso compartilhado.</li>
+</ul>
+<p>Responderemos em até <strong>30 dias</strong> (prorrogáveis uma vez por 60 dias para solicitações complexas). Não cobramos taxas, exceto em casos de solicitações excessivas.</p>
+<p><strong>Califórnia (CCPA / CPRA).</strong> Residentes da Califórnia também têm o direito de saber as categorias e os itens específicos de informações pessoais coletadas, corrigir dados imprecisos e limitar o uso de informações pessoais sensíveis. Não vendemos nem compartilhamos informações pessoais para publicidade comportamental cross-context.</p>
+<p><strong>Autoridade de controle.</strong> Você pode apresentar reclamação à sua autoridade local de proteção de dados — por exemplo, a Autoridade Nacional de Proteção de Dados (ANPD) no Brasil, a Autoridade Turca de Proteção de Dados Pessoais (KVKK Kurumu), a Comissão Irlandesa de Proteção de Dados (para residentes do EEE roteados via Irlanda) ou a ICO do Reino Unido.</p>
+<hr>
+<h2 id="8-privacidade-de-menores">8. Privacidade de menores</h2>
+<p>A Visara é classificada como <strong>17+</strong> na App Store e equivalente no Google Play. O App <strong>não é destinado a menores de 13 anos</strong> e, conforme as leis da UE sobre idade de consentimento digital, usuários menores de 16 anos (ou a idade definida localmente — 13 a 16) devem obter consentimento parental. No Brasil, conforme a LGPD (Art. 14), tratamento de dados de crianças e adolescentes exige consentimento específico de pelo menos um dos pais ou responsável legal. Coletamos a informação mínima necessária para verificar a idade durante o onboarding. Se descobrirmos que coletamos dados pessoais de uma criança em violação desta Política, os excluiremos prontamente. Por favor, entre em contato com <strong>itapps.contac@gmail.com</strong> caso acredite que dados de uma criança foram coletados.</p>
+<hr>
+<h2 id="9-seguranca">9. Segurança</h2>
+<p>Protegemos as informações pessoais com salvaguardas-padrão da indústria:</p>
+<ul>
+<li>Transport Layer Security (TLS 1.2+) para todos os dados em trânsito.</li>
+<li>Criptografia em repouso para arquivos armazenados e campos de banco de dados.</li>
+<li>Tokens HMAC assinados e de curta duração entre o App e o nosso proxy de backend.</li>
+<li>Controles de acesso rigorosos e logs de auditoria para sistemas internos.</li>
+<li>Varredura periódica de dependências e revisão de segurança para versões principais.</li>
+</ul>
+<p>Nenhum sistema é perfeitamente seguro. Se tomarmos conhecimento de uma violação de dados pessoais que provavelmente resulte em risco aos seus direitos e liberdades, notificaremos a autoridade competente em até 72 horas e, quando exigido, informaremos os usuários afetados sem demora injustificada.</p>
+<hr>
+<h2 id="10-cookies-e-rastreamento">10. Cookies e rastreamento</h2>
+<p>O App em si não usa cookies. O site que hospeda esta Política de Privacidade é uma página estática que não define cookies de rastreamento e não coleta analítica. Respeitamos sinais <strong>Global Privacy Control (GPC)</strong> como opção de exclusão para venda/compartilhamento.</p>
+<hr>
+<h2 id="11-aviso-legal-apenas-informativo">11. Aviso legal — apenas informativo</h2>
+<p>As pontuações, submétricas e planos produzidos pela Visara são fornecidos apenas como <strong>orientação de aprimoramento pessoal e entretenimento</strong>. <strong>Não</strong> constituem aconselhamento médico, dermatológico, psicológico, cosmético ou diagnóstico. Consulte um profissional qualificado para qualquer preocupação relativa à sua saúde física ou mental.</p>
+<hr>
+<h2 id="12-alteracoes-desta-politica">12. Alterações desta Política</h2>
+<p>Se alterarmos esta Política, publicaremos a nova versão no App e atualizaremos a data <strong>"Última atualização"</strong>. Alterações substanciais serão destacadas com um aviso no App. O uso contínuo do App após a entrada em vigor das alterações constitui aceitação da Política revisada.</p>
+<hr>
+<h2 id="13-idiomas">13. Idiomas</h2>
+<p>Esta Política de Privacidade é publicada em inglês, turco, alemão, espanhol, francês e português brasileiro para sua conveniência. <strong>Em caso de divergência entre traduções, a versão em inglês é o texto legal vinculante.</strong></p>
+<hr>
+<h2 id="14-contato">14. Contato</h2>
+<p>Dúvidas, solicitações de direitos ou preocupações? Lemos cada mensagem.</p>
+<p><strong>E-mail:</strong> itapps.contac@gmail.com
+<strong>Operador:</strong> IT Apps — Visara</p>
+
+    <footer>
+      <span>© 2026 IT Apps · Visara</span>
+      <span><a href="mailto:itapps.contac@gmail.com">itapps.contac@gmail.com</a></span>
+    </footer>
+  </main>
+</body>
+</html>

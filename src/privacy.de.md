@@ -3,7 +3,7 @@
 **Gültig ab:** 29. April 2026
 **Zuletzt aktualisiert:** 29. April 2026
 **Verantwortlicher:** IT Apps (Betreiber der mobilen Anwendung Visara)
-**Kontakt:** itapps.contac@gmail.com
+**Kontakt:** itapps.contact@gmail.com
 
 Diese Datenschutzerklärung beschreibt, welche personenbezogenen Daten Visara („**Visara**", „**wir**", „**uns**") erhebt, wenn Sie die mobile Anwendung Visara (die „**App**") nutzen, wie wir sie verwenden, mit wem wir sie teilen und welche Rechte Sie haben. Visara ist so konzipiert, dass die Datenerhebung standardmäßig minimiert wird und biometrische Daten nach Möglichkeit auf dem Gerät verarbeitet werden.
 
@@ -13,7 +13,7 @@ Wenn Sie mit dieser Erklärung nicht einverstanden sind, nutzen Sie die App bitt
 
 ## 1. Wer wir sind
 
-Visara ist ein KI-gestützter Glow-up-Coach. Sie machen ein Selfie; die App erstellt einen Score, Teilmetriken und einen personalisierten wöchentlichen Verbesserungsplan. Die App wird von **IT Apps** betrieben, erreichbar unter **itapps.contac@gmail.com**.
+Visara ist ein KI-gestützter Glow-up-Coach. Sie machen ein Selfie; die App erstellt einen Score, Teilmetriken und einen personalisierten wöchentlichen Verbesserungsplan. Die App wird von **IT Apps** betrieben, erreichbar unter **itapps.contact@gmail.com**.
 
 Für Nutzer im Europäischen Wirtschaftsraum (EWR), im Vereinigten Königreich und in der Türkei ist IT Apps der **Verantwortliche** für die unten beschriebenen personenbezogenen Daten.
 
@@ -27,7 +27,7 @@ Für Nutzer im Europäischen Wirtschaftsraum (EWR), im Vereinigten Königreich u
 - **Selfie / Gesichtsfoto.** Aufgenommen mit der Kamera Ihres Geräts, wenn Sie eine Analyse anfordern.
 - **Coach-Nachrichten.** Text, den Sie an die optionale KI-Coach-Funktion senden.
 - **Konto-Identifikatoren** (falls Sie ein Konto erstellen). Eine pseudonyme Installations-ID, die auf Ihrem Gerät erzeugt wird. Wir fragen **nicht** nach Ihrem rechtlichen Namen.
-- **Support-Korrespondenz.** Alle Inhalte, die Sie uns an **itapps.contac@gmail.com** senden (E-Mail-Adresse, Nachrichtentext, Anhänge).
+- **Support-Korrespondenz.** Alle Inhalte, die Sie uns an **itapps.contact@gmail.com** senden (E-Mail-Adresse, Nachrichtentext, Anhänge).
 
 ### 2.2. Informationen, die wir aus Ihrem Selfie ableiten
 
@@ -71,7 +71,7 @@ Wir treffen **keine** ausschließlich automatisierten Entscheidungen mit rechtli
 
 Ihr Selfie und die abgeleiteten Gesichts-Landmarken sind **biometrische Daten besonderer Kategorien** nach Art. 9 DSGVO und sensible personenbezogene Daten nach Art. 6 KVKK. Wir wenden daher zusätzliche Schutzmaßnahmen an:
 
-- **Ausdrückliche Einwilligung.** Vor Ihrem ersten Scan bitten wir um Ihre ausdrückliche Einwilligung. Sie können sie jederzeit unter **Einstellungen → Datenschutzkontrollen** oder per E-Mail an **itapps.contac@gmail.com** widerrufen.
+- **Ausdrückliche Einwilligung.** Vor Ihrem ersten Scan bitten wir um Ihre ausdrückliche Einwilligung. Sie können sie jederzeit unter **Einstellungen → Datenschutzkontrollen** oder per E-Mail an **itapps.contact@gmail.com** widerrufen.
 - **Zuerst auf dem Gerät.** Die Gesichtserkennung läuft auf Ihrem Gerät. Standardmäßig ist der Cloud-Analyseweg deaktiviert und Ihr Rohbild verlässt Ihr Telefon nie.
 - **Keine Speicherung.** Wenn der Cloud-Weg aktiviert ist, wird das für eine bestimmte Analyse verwendete Selfie gelöscht, sobald die Analyse zurückgegeben wird (typischerweise innerhalb von Sekunden).
 - **Kein Training.** Wir verwenden Ihre Selfies oder abgeleiteten Metriken nicht zum Training irgendeines Machine-Learning-Modells.
@@ -116,7 +116,7 @@ Personenbezogene Daten können in Länder außerhalb Ihres Landes übermittelt w
 
 ## 7. Ihre Rechte
 
-Je nachdem, wo Sie wohnen, haben Sie die folgenden Rechte in Bezug auf Ihre personenbezogenen Daten. Sie können diese ausüben, indem Sie eine E-Mail an **itapps.contac@gmail.com** senden oder die In-App-Schaltfläche **Einstellungen → Meine Daten löschen** verwenden.
+Je nachdem, wo Sie wohnen, haben Sie die folgenden Rechte in Bezug auf Ihre personenbezogenen Daten. Sie können diese ausüben, indem Sie eine E-Mail an **itapps.contact@gmail.com** senden oder die In-App-Schaltfläche **Einstellungen → Meine Daten löschen** verwenden.
 
 - **Auskunft** — Verlangen Sie eine Kopie Ihrer personenbezogenen Daten.
 - **Berichtigung** — Verlangen Sie die Berichtigung unrichtiger Daten.
@@ -137,7 +137,7 @@ Wir antworten innerhalb von **30 Tagen** (für komplexe Anfragen einmal um 60 Ta
 
 ## 8. Datenschutz von Kindern
 
-Visara ist im App Store mit **17+** und bei Google Play entsprechend bewertet. Die App ist **nicht für Personen unter 13 Jahren bestimmt**, und nach den EU-Gesetzen zum digitalen Mündigkeitsalter müssen Nutzer unter 16 Jahren (oder dem lokal festgelegten Alter — 13 bis 16) die elterliche Einwilligung einholen. Wir erheben beim Onboarding nur die zur Altersverifikation nötigen Mindestinformationen. Falls wir feststellen, dass wir personenbezogene Daten eines Kindes unter Verstoß gegen diese Erklärung erfasst haben, löschen wir sie umgehend. Bitte kontaktieren Sie **itapps.contac@gmail.com**, falls Sie der Meinung sind, dass die Daten eines Kindes erfasst wurden.
+Visara ist im App Store mit **17+** und bei Google Play entsprechend bewertet. Die App ist **nicht für Personen unter 13 Jahren bestimmt**, und nach den EU-Gesetzen zum digitalen Mündigkeitsalter müssen Nutzer unter 16 Jahren (oder dem lokal festgelegten Alter — 13 bis 16) die elterliche Einwilligung einholen. Wir erheben beim Onboarding nur die zur Altersverifikation nötigen Mindestinformationen. Falls wir feststellen, dass wir personenbezogene Daten eines Kindes unter Verstoß gegen diese Erklärung erfasst haben, löschen wir sie umgehend. Bitte kontaktieren Sie **itapps.contact@gmail.com**, falls Sie der Meinung sind, dass die Daten eines Kindes erfasst wurden.
 
 ---
 
@@ -183,5 +183,5 @@ Diese Datenschutzerklärung wird zu Ihrer Bequemlichkeit in Englisch, Türkisch,
 
 Fragen, Rechteanfragen oder Bedenken? Wir lesen jede Nachricht.
 
-**E-Mail:** itapps.contac@gmail.com
+**E-Mail:** itapps.contact@gmail.com
 **Betreiber:** IT Apps — Visara
