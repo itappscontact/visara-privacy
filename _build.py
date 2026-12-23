@@ -39,11 +39,10 @@ SRC = HERE / "src"
 LOCALES = [
     ("en",    "privacy.en.md",    "English",              "en"),
     ("tr",    "privacy.tr.md",    "Türkçe",               "tr"),
-    ("de",    "privacy.de.md",    "Deutsch",              "de"),
-    ("es",    "privacy.es.md",    "Español",              "es"),
-    ("fr",    "privacy.fr.md",    "Français",             "fr"),
-    ("pt-br", "privacy.pt-br.md", "Português (Brasil)",   "pt-BR"),
 ]
+
+# Languages that used to have a page. Their addresses forward to English.
+RETIRED = ["de", "es", "fr", "pt-br"]
 
 
 PAGE_TEMPLATE = """<!doctype html>
@@ -249,7 +248,7 @@ INDEX_TEMPLATE = """<!doctype html>
   <title>Visara — Privacy Policy</title>
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="robots" content="index,follow" />
-  <meta name="description" content="Visara Privacy Policy. Available in English, Turkish, German, Spanish, French and Brazilian Portuguese." />
+  <meta name="description" content="Visara Privacy Policy. Available in English and Turkish." />
   <link rel="canonical" href="https://itappscontact.github.io/visara-privacy/" />
   {hreflang_tags}
   <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
@@ -387,7 +386,7 @@ INDEX_TEMPLATE = """<!doctype html>
     <div class="langs">{lang_buttons}</div>
 
     <footer>
-      Operated by IT Apps · <a href="mailto:itapps.contact@gmail.com">itapps.contact@gmail.com</a>
+      Operated by İsmail Taşpınar (IT Apps) · <a href="mailto:itapps.contact@gmail.com">itapps.contact@gmail.com</a>
     </footer>
   </main>
 </body>
@@ -406,7 +405,7 @@ def render_markdown(md_path: Path) -> str:
     # "Fecha" / "Date" / "Data de vigência" → mark it as .meta.
     html = re.sub(
         r"(<h1[^>]*>.*?</h1>\s*<p)>(\s*<strong>(?:"
-        r"Effective date|Yürürlük tarihi|Gültig ab|Fecha de entrada|"
+        r"Last updated|Son güncelleme|Effective date|Yürürlük tarihi|Gültig ab|Fecha de entrada|"
         r"Date d&#8217;entrée|Date d'entrée|Data de vigência"
         r"))",
         r'\1 class="meta">\2',
@@ -442,12 +441,12 @@ def build_locale_page(code: str, src_filename: str, html_lang: str) -> None:
         "pt-br": "Política de Privacidade",
     }[code]
     description = {
-        "en": "How Visara collects, uses, and protects your information. GDPR / KVKK / CCPA compliant.",
-        "tr": "Visara bilgilerinizi nasıl toplar, kullanır ve korur. GDPR / KVKK / CCPA uyumlu.",
-        "de": "Wie Visara Ihre Informationen erhebt, verwendet und schützt. DSGVO / KVKK / CCPA-konform.",
-        "es": "Cómo Visara recopila, utiliza y protege tu información. Cumple RGPD / KVKK / CCPA.",
-        "fr": "Comment Visara collecte, utilise et protège vos informations. Conforme RGPD / KVKK / CCPA.",
-        "pt-br": "Como a Visara coleta, usa e protege suas informações. Conforme RGPD / LGPD / KVKK / CCPA.",
+        "en": "How Visara collects, uses, and protects your information.",
+        "tr": "Visara bilgilerinizi nasıl toplar, kullanır ve korur.",
+        "de": "Wie Visara Ihre Informationen erhebt, verwendet und schützt.",
+        "es": "Cómo Visara recopila, utiliza y protege tu información.",
+        "fr": "Comment Visara collecte, utilise et protège vos informations.",
+        "pt-br": "Como a Visara coleta, usa e protege suas informações.",
     }[code]
 
     out_dir = HERE / code
@@ -512,6 +511,14 @@ def main() -> None:
     build_index()
     for code, src, _label, html_lang in LOCALES:
         build_locale_page(code, src, html_lang)
+    for code in RETIRED:
+        (HERE / code).mkdir(exist_ok=True)
+        (HERE / code / "index.html").write_text(
+            '<!doctype html><html lang="en"><head><meta charset="utf-8" /><title>Visara</title>'
+            '<meta name="robots" content="noindex" /><meta http-equiv="refresh" content="0; url=../en/" />'
+            '</head><body><a href="../en/">Continue in English</a></body></html>\n',
+            encoding="utf-8",
+        )
     print("Done.")
 
 

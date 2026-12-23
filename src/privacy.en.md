@@ -1,187 +1,85 @@
-# Visara — Privacy Policy
+# Visara Privacy Policy
 
-**Effective date:** 29 April 2026
-**Last updated:** 29 April 2026
-**Controller:** IT Apps (operator of the Visara mobile application)
+**Last updated:** 24 December 2026
+**Controller:** İsmail Taşpınar (IT Apps), operator of the Visara app
 **Contact:** itapps.contact@gmail.com
 
-This Privacy Policy explains what personal information Visara ("**Visara**", "**we**", "**us**") collects when you use the Visara mobile application (the "**App**"), how we use it, who we share it with, and the rights you have. Visara is designed to minimise data collection by default and to process biometric information on-device whenever possible.
+## In short
 
-If you do not agree with this Policy, please do not use the App.
+- Your photos stay on your phone. The app has no function that uploads them.
+- Your face is measured on your phone, only after you agree. Style ideas and try-on previews are also made on your phone.
+- There is no account, no advertising and no sale of data.
+- Payments are handled by Apple or Google. RevenueCat tells the app whether you have Pro.
+- On Android, Google's face detection library sends Google technical usage data. It does not include your photos.
+- Visara is for people aged 18 and over.
 
----
+## What stays on your phone
 
-## 1. Who we are
-
-Visara is an AI glow-up coach. You take a selfie; the App produces a score, sub-metrics, and a personalised weekly improvement plan. The App is operated by **IT Apps**, reachable at **itapps.contact@gmail.com**.
-
-For European Economic Area (EEA), United Kingdom, and Türkiye users, IT Apps is the **data controller** of the personal information described below.
-
----
-
-## 2. The information we collect
-
-### 2.1. Information you give us directly
-
-- **Onboarding answers.** Age range, gender (or "prefer not to say"), and goal selections you pick during onboarding. Stored on your device.
-- **Selfie / face photo.** Captured from your device camera when you request an analysis.
-- **Coach messages.** Text you send to the optional AI coach feature.
-- **Account identifiers** (if you create an account). A pseudonymous install ID generated on your device. We do **not** ask for your legal name.
-- **Support correspondence.** Any content you send us at **itapps.contact@gmail.com** (email address, message body, attachments).
-
-### 2.2. Information we derive from your selfie
-
-- **Facial landmarks and geometric metrics.** Detected **on your device** using Google ML Kit Face Detection (Android) or Apple Vision (iOS) — for example symmetry ratio, jawline angle, canthal tilt, smile probability. These are numeric values, not images.
-- **Holistic score and plan.** Generated either entirely on your device using a deterministic template engine, or — when the cloud analysis path is enabled — by sending your selfie and derived metrics to our processor (Google — Gemini API) through our secure backend proxy. You will see an in-app notice the first time the cloud path is used and may decline.
-
-### 2.3. Information collected automatically
-
-- **Device and diagnostic data.** Operating system, app version, device model, locale, and crash logs **stay on your device** unless you opt in to share them.
-- **Subscription and purchase data.** Managed by Apple/Google and our subscription processor (RevenueCat). We receive a pseudonymous user ID, plan, trial status, renewal date, and receipt validation result — **not** your full card number.
-
-### 2.4. Information we do **not** collect
-
-- We do not collect precise GPS location, contacts, microphone audio, SMS, call logs, or social graph.
-- We do not use advertising identifiers (IDFA / Android Advertising ID).
-- We do not show you adverts.
-- We do not sell personal information.
-- We do not use your selfies to train any AI model.
-
----
-
-## 3. How we use your information
-
-We use your information only for the purposes below, and only for as long as necessary.
-
-| Purpose | Legal basis (EEA / UK / Türkiye) |
+| Data | Why |
 |---|---|
-| Generate your score, sub-metrics, and plan | Contract performance (Art. 6(1)(b) GDPR; Art. 5(2)(c) KVKK) |
-| Process your selfie as **biometric data** for analysis | **Explicit consent** (Art. 9(2)(a) GDPR; Art. 6(3) KVKK). You can withdraw consent at any time. |
-| Operate, maintain, and secure the App | Legitimate interests (Art. 6(1)(f) GDPR) — running a safe service |
-| Detect misuse, fraud, or policy violations | Legitimate interests / legal obligation |
-| Process subscription payments and validate receipts | Contract performance |
-| Send optional product notifications (e.g. "time for your weekly re-scan") | Consent — you can disable in system settings |
-| Comply with applicable law, respond to lawful requests | Legal obligation |
+| Your photos | To show your weekly series and compare two dates |
+| Measurements taken from them: left and right difference, eye tilt, eye spacing, mouth width, mid to lower face; and the light, angle and distance of the photo | To show your face profile and to warn you when two photos are not comparable |
+| Your own 1 to 5 ratings, goals, routine level, available time and age range | To choose your daily steps and to keep out people under 18 |
+| Style topics you follow, the undertone you choose and any proportion you correct | To pick makeup, hair, beard, brow, glasses and colour ideas for you |
+| Completed steps, language, reminder choices and the last known subscription status | To run the app, also without internet |
 
-We do **not** make solely automated decisions with legal or similarly significant effects about you. The score and plan are **informational** only, not medical, psychological, or professional advice.
+We never receive this data from your phone; the subscription status itself comes from RevenueCat (see below). Photos, measurements, ratings and your plan are kept out of iCloud, Google and device-transfer backups, so they are gone if you delete the app or lose the phone.
 
----
+## Face measurements and your consent
 
-## 4. Biometric data — special protections
+Measuring a face can count as processing biometric or other sensitive data in some countries. Visara does it only after you tick the consent box, and only on your phone, using Apple Vision on iPhone and iPad or Google ML Kit on Android. The app uses the measurements to show your profile, to pick style ideas that suit your proportions and to place previews such as lipstick, glasses or a beard on your photo. Previews are drawn on the screen and are not saved. The measurements are not used to identify you or anyone else, and not to train any model.
 
-Your selfie and the derived facial landmarks are **special-category biometric data** under GDPR Art. 9 and sensitive personal data under KVKK Art. 6. We therefore apply extra protections:
+You can withdraw consent at any time: delete a single photo from its page, or everything in **Settings → Delete all my data**. You can also turn off camera access in your phone's settings.
 
-- **Explicit consent.** Before your first scan we ask for your affirmative consent. You can withdraw it at any time from **Settings → Privacy controls** or by emailing **itapps.contact@gmail.com**.
-- **On-device first.** The face detection step runs on your device. By default the cloud analysis path is disabled and your raw image never leaves your phone.
-- **No retention.** When the cloud path is enabled, the selfie used for a given analysis is deleted from our backend as soon as the analysis is returned (typically within seconds).
-- **No training.** We do not use your selfies or derived metrics to train any machine-learning model.
+## What leaves your phone
 
----
+**Purchases.** Apple or Google processes your payment. RevenueCat, Inc. checks the purchase for us. It handles a random app user ID, the product, purchase and expiry dates, trial status, technical details such as app version and device type, and the country estimated from your IP address. We use this to unlock Pro and to see how many subscriptions we have. We do not receive your name or card number. The app contacts RevenueCat when it starts, also if you have not bought anything. [RevenueCat privacy policy](https://www.revenuecat.com/privacy)
 
-## 5. Third-party processors and disclosure of your data
+**Google ML Kit (Android only).** The library sends Google diagnostic and usage data: device model and system version, app name and version, an identifier for this installation, speed, image format and size, event types and error codes. [Google's description](https://developers.google.com/ml-kit/android-data-disclosure)
 
-We share personal information only with the service providers listed below, and only under written contracts that require confidentiality and data protection. They act as **processors** on our behalf.
+**Store statistics.** If you allow it in your phone's settings, Apple or Google may give us crash and usage statistics.
 
-| Processor | Purpose | Location |
-|---|---|---|
-| **Google — Gemini API** | Holistic face analysis and plan generation when the cloud path is enabled | United States / EEA |
-| **Apple App Store / Google Play** | App distribution, in-app purchases | Global |
-| **RevenueCat** | Subscription receipt validation | United States |
-| **Cloudflare Workers** | Secure API proxy, rate-limiting | Global edge |
+**Email.** If you write to us, we receive your address and message and use them to answer you.
 
-We do not currently use third-party analytics, attribution, or crash-reporting services. If we ever add one, we will update this Policy and, where legally required, ask for your consent.
+**Sharing.** If you choose to share a card, it goes to the app or person you pick. Your photos are on the card only if you switch that on.
 
-**November 2025 App Store requirement.** Before sending your selfie to a third-party AI system (Gemini), we display an explicit in-app notice and obtain your consent, as required by Apple's AI-disclosure guideline.
+These companies may process data outside your country, including in the United States, under the safeguards described in their own policies.
 
-We do **not** sell or "share" your personal information for cross-context behavioural advertising (CCPA/CPRA terms). We do not build advertising profiles.
+## Legal grounds (EEA, UK, Türkiye)
 
-### International transfers
+- Face measurements on your phone: your explicit consent
+- Purchases and access to Pro: our contract with you
+- Technical data from libraries, answering email: our legitimate interest in a working app and in helping you
+- Tax and accounting records: legal obligation
 
-Personal data may be transferred outside your country — for example, to the United States. When we transfer data out of the EEA, UK, or Türkiye, we rely on the European Commission's **Standard Contractual Clauses** (or the equivalent UK/Türkiye instruments) together with supplementary technical measures (encryption in transit and at rest).
+## How long data is kept
 
----
+- On your phone: until you delete it or the app
+- Purchase records: as long as needed to provide Pro and as the law requires
+- Emails: up to 24 months after the last message
 
-## 6. How long we keep your data
+## Your rights
 
-| Data category | Retention |
-|---|---|
-| Selfie images (cloud analysis path) | Deleted within seconds of completing the analysis |
-| Facial metrics, scores and plans | Stored on your device; deleted when you choose **Delete my data** in Settings |
-| Coach chat history | Stored on your device; deleted when you choose **Delete my data** in Settings |
-| Anonymous install ID | Up to 12 months in our backend, then automatically expires |
-| Subscription / receipt records | As long as legally required for tax and accounting (up to 10 years), held by Apple/Google/RevenueCat |
-| Support correspondence | Up to 24 months, then deleted |
+Depending on where you live, you can ask for access, correction, deletion, restriction or a copy of your data, object to its use, and complain to your data protection authority. In Türkiye these are the rights in Article 11 of Law No. 6698 (KVKK). Write to itapps.contact@gmail.com. We answer within 30 days.
 
----
+We cannot see what is stored only on your phone, so only you can delete it. To have the purchase record at RevenueCat deleted, send us your store receipt so we can find it. We do not sell personal data or share it for advertising.
 
-## 7. Your rights
+## Age
 
-Depending on where you live, you have the following rights over your personal data. You can exercise any of these by emailing **itapps.contact@gmail.com** or using the in-app **Settings → Delete my data** button.
+Visara is not for anyone under 18. If you answer that you are under 18, the app stops, takes no photo and keeps only that answer on the phone.
 
-- **Access** — Ask for a copy of your personal data.
-- **Rectification** — Ask us to correct inaccurate data.
-- **Erasure / "Right to be forgotten"** — Ask us to delete your data.
-- **Restriction** — Ask us to pause certain processing.
-- **Portability** — Ask for a machine-readable export of your data.
-- **Objection** — Object to processing based on legitimate interests.
-- **Withdraw consent** — Withdraw biometric or marketing consent at any time. This does not affect the lawfulness of processing before withdrawal.
-- **Automated decision-making** — You can ask for human review of any decision; Visara does not use solely automated decisions with significant effects.
+## Security
 
-We will respond within **30 days** (extendable once by 60 days for complex requests). There is no charge unless requests are excessive.
+Files are in the app's private storage, protected by your phone's own encryption. Connections use HTTPS. No system is perfectly secure; use a screen lock.
 
-**California (CCPA / CPRA).** California residents additionally have the right to know the categories and specific pieces of personal information collected, to correct inaccurate data, and to limit the use of sensitive personal information. We do not sell or share personal information for cross-context behavioural advertising.
+## Not medical advice
 
-**Supervisory authority.** You may complain to your local data-protection authority — for example, the Turkish Personal Data Protection Authority (KVKK Kurumu), the Irish Data Protection Commission (for EEA residents routed through Ireland), or the UK ICO.
+Visara shows measurements and photos. It does not diagnose or treat anything.
 
----
+## If you still use version 1.0 on Android
 
-## 8. Children's privacy
+That version also measures faces only on the phone and does not upload photos. It differs in one way: Android may include its app data in your Google backup. You can turn that off in your phone's backup settings, or update the app.
 
-Visara is rated **17+** on the App Store and the equivalent on Google Play. The App is **not intended for anyone under 13**, and under EU age-of-digital-consent laws users under 16 (or the age set locally — 13 to 16) must obtain parental consent. We collect the minimum information necessary to verify age during onboarding. If we learn that we have collected personal data from a child in violation of this Policy, we will delete it promptly. Please contact **itapps.contact@gmail.com** if you believe a child's data has been collected.
+## Changes
 
----
-
-## 9. Security
-
-We protect personal information with industry-standard safeguards:
-
-- Transport Layer Security (TLS 1.2+) for all data in transit.
-- Encryption at rest for stored files and database fields.
-- Signed, short-lived HMAC tokens between the App and our backend proxy.
-- Strict access controls and audit logs for internal systems.
-- Regular dependency scanning and security review for major releases.
-
-No system is perfectly secure. If we learn of a personal-data breach that is likely to result in a risk to your rights and freedoms, we will notify the competent authority within 72 hours and, where required, inform affected users without undue delay.
-
----
-
-## 10. Cookies and tracking
-
-The App itself does not use cookies. The website hosting this Privacy Policy is a static page that does not set tracking cookies and does not collect analytics. We honour **Global Privacy Control (GPC)** signals as an opt-out of sale/sharing.
-
----
-
-## 11. Disclaimer — informational only
-
-The scores, sub-metrics, and plans produced by Visara are provided for **self-improvement and entertainment guidance** only. They are **not** medical, dermatological, psychological, cosmetic, or diagnostic advice. Consult a qualified professional for any concern about your physical or mental health.
-
----
-
-## 12. Changes to this Policy
-
-If we change this Policy, we will post the new version in the App and update the **"Last updated"** date. Material changes will be highlighted with an in-app notice. Continued use of the App after changes take effect constitutes acceptance of the revised Policy.
-
----
-
-## 13. Languages
-
-This Privacy Policy is published in English, Turkish, German, Spanish, French and Brazilian Portuguese for your convenience. **The English version is the binding legal text** in case of any difference between translations.
-
----
-
-## 14. Contact
-
-Questions, rights requests, or concerns? We read every message.
-
-**Email:** itapps.contact@gmail.com
-**Operator:** IT Apps — Visara
+We update the date above when this policy changes. If a future version were to send photos or face measurements off your phone, we would ask for your separate consent first.

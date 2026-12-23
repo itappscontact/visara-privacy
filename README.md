@@ -1,5 +1,8 @@
 # visara-privacy
 
+> **24 December 2026:** only English and Turkish are maintained; `de`, `es`, `fr` and `pt-br` forward to English.
+> The notes below about six languages and a cloud (Gemini) path are out of date.
+
 Public Privacy Policy site for the **Visara** mobile app.
 Operated by **IT Apps** · contact: [itapps.contact@gmail.com](mailto:itapps.contact@gmail.com).
 
